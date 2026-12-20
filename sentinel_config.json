@@ -1,5 +1,5 @@
 {
-    "last_update": "2026-12-20 06:44:50",
+    "last_update": "2026-12-20 13:37:54",
     "global_strategy": "Quantum_Engine_V15_FullMatrix",
     "assets": {
         "EURUSD=X": {
@@ -17,7 +17,7 @@
                 "macro_trend": "sell",
                 "market_regime": "range"
             },
-            "expiration_utc": "2026-12-20 08:44:50",
+            "expiration_utc": "2026-12-20 15:37:54",
             "target_tp1_pips": 7.8,
             "target_tp2_pips": 59.5,
             "target_sl_pips": 5.9,
@@ -42,7 +42,7 @@
                 "macro_trend": "sell",
                 "market_regime": "range"
             },
-            "expiration_utc": "2026-12-20 08:44:50",
+            "expiration_utc": "2026-12-20 15:37:54",
             "target_tp1_pips": 9.1,
             "target_tp2_pips": 38.3,
             "target_sl_pips": 6.8,
@@ -67,7 +67,7 @@
                 "macro_trend": "flat",
                 "market_regime": "range"
             },
-            "expiration_utc": "2026-12-20 08:44:50",
+            "expiration_utc": "2026-12-20 15:37:54",
             "target_tp1_pips": 5.0,
             "target_tp2_pips": 15.5,
             "target_sl_pips": 3.0,
@@ -92,7 +92,7 @@
                 "macro_trend": "flat",
                 "market_regime": "range"
             },
-            "expiration_utc": "2026-12-20 08:44:50",
+            "expiration_utc": "2026-12-20 15:37:54",
             "target_tp1_pips": 5.0,
             "target_tp2_pips": 12.6,
             "target_sl_pips": 3.0,
@@ -117,7 +117,7 @@
                 "macro_trend": "flat",
                 "market_regime": "range"
             },
-            "expiration_utc": "2026-12-20 08:44:50",
+            "expiration_utc": "2026-12-20 15:37:54",
             "target_tp1_pips": 17.4,
             "target_tp2_pips": 27.4,
             "target_sl_pips": 13.0,
@@ -142,7 +142,7 @@
                 "macro_trend": "buy",
                 "market_regime": "range"
             },
-            "expiration_utc": "2026-12-20 08:44:50",
+            "expiration_utc": "2026-12-20 15:37:54",
             "target_tp1_pips": 7.3,
             "target_tp2_pips": 28.1,
             "target_sl_pips": 5.5,
@@ -167,7 +167,7 @@
                 "macro_trend": "buy",
                 "market_regime": "trending"
             },
-            "expiration_utc": "2026-12-20 08:44:50",
+            "expiration_utc": "2026-12-20 15:37:54",
             "target_tp1_pips": 11.2,
             "target_tp2_pips": 45.3,
             "target_sl_pips": 8.4,
@@ -192,7 +192,7 @@
                 "macro_trend": "sell",
                 "market_regime": "range"
             },
-            "expiration_utc": "2026-12-20 08:44:50",
+            "expiration_utc": "2026-12-20 15:37:54",
             "target_tp1_pips": 15.7,
             "target_tp2_pips": 65.4,
             "target_sl_pips": 11.8,
@@ -217,7 +217,7 @@
                 "macro_trend": "sell",
                 "market_regime": "range"
             },
-            "expiration_utc": "2026-12-20 08:44:50",
+            "expiration_utc": "2026-12-20 15:37:54",
             "target_tp1_pips": 18.6,
             "target_tp2_pips": 37.3,
             "target_sl_pips": 13.9,
@@ -242,7 +242,7 @@
                 "macro_trend": "flat",
                 "market_regime": "range"
             },
-            "expiration_utc": "2026-12-20 08:44:50",
+            "expiration_utc": "2026-12-20 15:37:54",
             "target_tp1_pips": 9.8,
             "target_tp2_pips": 20.2,
             "target_sl_pips": 7.4,
@@ -267,7 +267,7 @@
                 "macro_trend": "buy",
                 "market_regime": "range"
             },
-            "expiration_utc": "2026-12-20 08:44:50",
+            "expiration_utc": "2026-12-20 15:37:54",
             "target_tp1_pips": 8.0,
             "target_tp2_pips": 29.7,
             "target_sl_pips": 6.0,
@@ -292,7 +292,7 @@
                 "macro_trend": "flat",
                 "market_regime": "range"
             },
-            "expiration_utc": "2026-12-20 08:44:50",
+            "expiration_utc": "2026-12-20 15:37:54",
             "target_tp1_pips": 12.2,
             "target_tp2_pips": 43.1,
             "target_sl_pips": 9.1,
@@ -317,7 +317,7 @@
                 "macro_trend": "flat",
                 "market_regime": "range"
             },
-            "expiration_utc": "2026-12-20 08:44:50",
+            "expiration_utc": "2026-12-20 15:37:54",
             "target_tp1_pips": 16.3,
             "target_tp2_pips": 32.0,
             "target_sl_pips": 12.2,
@@ -342,7 +342,7 @@
                 "macro_trend": "sell",
                 "market_regime": "range"
             },
-            "expiration_utc": "2026-12-20 08:44:50",
+            "expiration_utc": "2026-12-20 15:37:54",
             "target_tp1_pips": 5.0,
             "target_tp2_pips": 37.3,
             "target_sl_pips": 3.4,
@@ -367,7 +367,7 @@
                 "macro_trend": "sell",
                 "market_regime": "range"
             },
-            "expiration_utc": "2026-12-20 08:44:50",
+            "expiration_utc": "2026-12-20 15:37:54",
             "target_tp1_pips": 17.1,
             "target_tp2_pips": 80.8,
             "target_sl_pips": 12.8,
@@ -392,7 +392,7 @@
                 "macro_trend": "sell",
                 "market_regime": "range"
             },
-            "expiration_utc": "2026-12-20 08:44:50",
+            "expiration_utc": "2026-12-20 15:37:54",
             "target_tp1_pips": 20.6,
             "target_tp2_pips": 111.5,
             "target_sl_pips": 15.4,
@@ -417,7 +417,7 @@
                 "macro_trend": "sell",
                 "market_regime": "trending"
             },
-            "expiration_utc": "2026-12-20 08:44:50",
+            "expiration_utc": "2026-12-20 15:37:54",
             "target_tp1_pips": 18.6,
             "target_tp2_pips": 105.0,
             "target_sl_pips": 13.9,
@@ -442,7 +442,7 @@
                 "macro_trend": "sell",
                 "market_regime": "range"
             },
-            "expiration_utc": "2026-12-20 08:44:50",
+            "expiration_utc": "2026-12-20 15:37:54",
             "target_tp1_pips": 12.5,
             "target_tp2_pips": 35.6,
             "target_sl_pips": 9.4,
@@ -467,7 +467,7 @@
                 "macro_trend": "sell",
                 "market_regime": "range"
             },
-            "expiration_utc": "2026-12-20 08:44:50",
+            "expiration_utc": "2026-12-20 15:37:54",
             "target_tp1_pips": 14.5,
             "target_tp2_pips": 44.5,
             "target_sl_pips": 10.9,
@@ -492,7 +492,7 @@
                 "macro_trend": "sell",
                 "market_regime": "range"
             },
-            "expiration_utc": "2026-12-20 08:44:50",
+            "expiration_utc": "2026-12-20 15:37:54",
             "target_tp1_pips": 27.9,
             "target_tp2_pips": 67.0,
             "target_sl_pips": 20.9,
@@ -517,7 +517,7 @@
                 "macro_trend": "sell",
                 "market_regime": "range"
             },
-            "expiration_utc": "2026-12-20 08:44:50",
+            "expiration_utc": "2026-12-20 15:37:54",
             "target_tp1_pips": 16.0,
             "target_tp2_pips": 73.2,
             "target_sl_pips": 12.0,
@@ -542,7 +542,7 @@
                 "macro_trend": "sell",
                 "market_regime": "range"
             },
-            "expiration_utc": "2026-12-20 08:44:50",
+            "expiration_utc": "2026-12-20 15:37:54",
             "target_tp1_pips": 14.4,
             "target_tp2_pips": 29.7,
             "target_sl_pips": 10.8,
@@ -567,7 +567,7 @@
                 "macro_trend": "sell",
                 "market_regime": "range"
             },
-            "expiration_utc": "2026-12-20 08:44:50",
+            "expiration_utc": "2026-12-20 15:37:54",
             "target_tp1_pips": 19.2,
             "target_tp2_pips": 35.7,
             "target_sl_pips": 14.4,
@@ -592,7 +592,7 @@
                 "macro_trend": "buy",
                 "market_regime": "range"
             },
-            "expiration_utc": "2026-12-20 08:44:50",
+            "expiration_utc": "2026-12-20 15:37:54",
             "target_tp1_pips": 17.0,
             "target_tp2_pips": 16.4,
             "target_sl_pips": 12.7,
@@ -617,7 +617,7 @@
                 "macro_trend": "flat",
                 "market_regime": "range"
             },
-            "expiration_utc": "2026-12-20 08:44:50",
+            "expiration_utc": "2026-12-20 15:37:54",
             "target_tp1_pips": 15.3,
             "target_tp2_pips": 28.4,
             "target_sl_pips": 11.5,
@@ -642,7 +642,7 @@
                 "macro_trend": "buy",
                 "market_regime": "range"
             },
-            "expiration_utc": "2026-12-20 08:44:50",
+            "expiration_utc": "2026-12-20 15:37:54",
             "target_tp1_pips": 8.9,
             "target_tp2_pips": 16.6,
             "target_sl_pips": 6.7,
@@ -667,7 +667,7 @@
                 "macro_trend": "buy",
                 "market_regime": "range"
             },
-            "expiration_utc": "2026-12-20 08:44:50",
+            "expiration_utc": "2026-12-20 15:37:54",
             "target_tp1_pips": 7.5,
             "target_tp2_pips": 11.1,
             "target_sl_pips": 5.6,
@@ -692,7 +692,7 @@
                 "macro_trend": "buy",
                 "market_regime": "range"
             },
-            "expiration_utc": "2026-12-20 08:44:50",
+            "expiration_utc": "2026-12-20 15:37:54",
             "target_tp1_pips": 16.9,
             "target_tp2_pips": 22.1,
             "target_sl_pips": 12.7,
@@ -717,7 +717,7 @@
                 "macro_trend": "sell",
                 "market_regime": "range"
             },
-            "expiration_utc": "2026-12-20 08:44:50",
+            "expiration_utc": "2026-12-20 15:37:54",
             "target_tp1_pips": 100.4,
             "target_tp2_pips": 290.0,
             "target_sl_pips": 75.3,
@@ -732,20 +732,20 @@
             "execution_lock": false,
             "regime": "range",
             "direction": "flat",
-            "entry_zone_min": 1539.81995,
-            "entry_zone_max": 1544.28003,
+            "entry_zone_min": 1548.37,
+            "entry_zone_max": 1553.07996,
             "market_state_snapshot": {
-                "analysis_price": 1552.18005,
-                "vwap": 1448.8383,
-                "rsi": 53.96,
-                "atr_pips": 60.6,
+                "analysis_price": 1570.44995,
+                "vwap": 1449.74313,
+                "rsi": 82.62,
+                "atr_pips": 57.2,
                 "macro_trend": "buy",
                 "market_regime": "range"
             },
-            "expiration_utc": "2026-12-20 08:44:50",
-            "target_tp1_pips": 121.1,
-            "target_tp2_pips": 180.6,
-            "target_sl_pips": 90.8,
+            "expiration_utc": "2026-12-20 15:37:54",
+            "target_tp1_pips": 114.4,
+            "target_tp2_pips": 363.3,
+            "target_sl_pips": 85.8,
             "risk_percent": 1.0,
             "is_crisis": true,
             "vsa_confirmed": true,
@@ -757,23 +757,23 @@
             "execution_lock": false,
             "regime": "trending",
             "direction": "flat",
-            "entry_zone_min": 42.679,
-            "entry_zone_max": 42.679,
+            "entry_zone_min": 42.565,
+            "entry_zone_max": 42.678,
             "market_state_snapshot": {
-                "analysis_price": 42.679,
-                "vwap": 38.55833,
-                "rsi": 39.17,
-                "atr_pips": 20.2,
+                "analysis_price": 43.417,
+                "vwap": 38.5705,
+                "rsi": 78.0,
+                "atr_pips": 17.6,
                 "macro_trend": "buy",
                 "market_regime": "trending"
             },
-            "expiration_utc": "2026-12-20 08:44:50",
-            "target_tp1_pips": 40.4,
-            "target_tp2_pips": 158.0,
-            "target_sl_pips": 30.3,
+            "expiration_utc": "2026-12-20 15:37:54",
+            "target_tp1_pips": 35.3,
+            "target_tp2_pips": 113.8,
+            "target_sl_pips": 26.4,
             "risk_percent": 1.0,
             "is_crisis": true,
-            "vsa_confirmed": false,
+            "vsa_confirmed": true,
             "squeeze_breakout": false,
             "veto": ""
         },
@@ -782,23 +782,23 @@
             "execution_lock": false,
             "regime": "range",
             "direction": "flat",
-            "entry_zone_min": 0.04972,
-            "entry_zone_max": 0.04972,
+            "entry_zone_min": 0.05093,
+            "entry_zone_max": 0.05093,
             "market_state_snapshot": {
-                "analysis_price": 0.04972,
-                "vwap": 0.04736,
-                "rsi": 64.71,
-                "atr_pips": 1.8,
+                "analysis_price": 0.05093,
+                "vwap": 0.04741,
+                "rsi": 71.57,
+                "atr_pips": 2.3,
                 "macro_trend": "buy",
                 "market_regime": "range"
             },
-            "expiration_utc": "2026-12-20 08:44:50",
+            "expiration_utc": "2026-12-20 15:37:54",
             "target_tp1_pips": 5.0,
-            "target_tp2_pips": 10.0,
-            "target_sl_pips": 3.0,
+            "target_tp2_pips": 19.9,
+            "target_sl_pips": 3.4,
             "risk_percent": 1.0,
             "is_crisis": false,
-            "vsa_confirmed": false,
+            "vsa_confirmed": true,
             "squeeze_breakout": false,
             "veto": ""
         }
